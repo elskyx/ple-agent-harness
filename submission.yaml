@@ -1,0 +1,13 @@
+# DRAFT SKELETON — not a valid submission yet.
+# Field semantics follow the official submission-template README:
+# this file declares the model and the install/start commands.
+# Validate with the PLE kit before any real use:  uv run python -m kit check <this repo>
+
+name: steady-badger-ple-harness   # TODO: final entry name
+
+# Stage 2 target model. Must be one of the official google-cloud/<id> identifiers.
+# Local dev may run any model; switch this to the target before the final commit.
+model_api: google-cloud/claude-opus-5-5
+
+install: pip install -r requirements.txt
+serve: python serve.py
