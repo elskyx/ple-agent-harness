@@ -36,3 +36,8 @@ uv run python -m kit artifacts ../kaggle-ple/harness-repo   # artifacts validati
 Final entry = one git commit containing code + `submission.yaml` + `artifacts/`,
 pushed to a public GitHub repo, linked from a Kaggle Writeup with the commit SHA.
 Deadline: **5 Jan 2027, 23:59 UTC**.
+
+
+## Forking & Use Permission
+
+Forking, copying, redistributing, or reusing this project requires prior written permission from Rizky Dwi Putra Piliang (elskyx / Zennn Dev). Contact: Telegram @elskyyyx or Instagram @zennndev.id. Use permitted by this repository's license remains allowed; written permission is required for any use beyond that license.
